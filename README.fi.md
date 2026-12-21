@@ -1,4 +1,4 @@
-**[English](README.md) · **Suomi****
+**[English](README.md) · **Finnish****
 # ![Logo](https://rasse2009.fi/louhos/assets/hematite/media/brand/footer-wordmark-v2.svg)  
 
 Louhos on kokoelma selainpohjaisia työkaluja tuotannon tarpeisiin. Louhoksesta löydät esimerkiksi cuelistat, lavakellot ja minuuttiaikataulut sekä työkalut kalustonhallintaan ja kameranvaihtojen ajoittamiseen.
