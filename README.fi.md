@@ -14,6 +14,4 @@ Selainpohjaisia työkaluja live-tuotantoon.
 | [Cue](https://rasse2009.fi/louhos/cue/) | Aja cuelistoja MIDI-, OSC- ja HTTP-toiminnoilla. |
 | [Interval](https://rasse2009.fi/louhos/interval/) | Seuraa kameranvaihtoja ja kuva-aikoja vMixissä. |
 | [Comms](https://rasse2009.fi/louhos/comms/) | Puhu ja kuuntele tuotantotiimin intercom-kanavilla. |
-| [Equipment](https://rasse2009.fi/louhos/equipment/) | Hallitse tuotantokalustoa ja varauksia. |
 
-Tämä arkisto sisältää julkiset tuote-esittelyt ja päivityslokin. Sovellusten lähdekoodi ei sisälly arkistoon.
