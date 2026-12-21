@@ -16,4 +16,3 @@ Browser-based tools for live production.
 | [Comms](https://rasse2009.fi/louhos/comms/) | Talk and listen across production intercom channels. |
 | [Equipment](https://rasse2009.fi/louhos/equipment/) | Manage production gear and bookings. |
 
-This repository contains public product information and release notes, not the application source code.
