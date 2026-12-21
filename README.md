@@ -14,5 +14,3 @@ Browser-based tools for live production.
 | [Cue](https://rasse2009.fi/louhos/cue/) | Run cue lists with MIDI, OSC and HTTP actions. |
 | [Interval](https://rasse2009.fi/louhos/interval/) | Track camera cuts and time on air in vMix. |
 | [Comms](https://rasse2009.fi/louhos/comms/) | Talk and listen across production intercom channels. |
-| [Equipment](https://rasse2009.fi/louhos/equipment/) | Manage production gear and bookings. |
-
