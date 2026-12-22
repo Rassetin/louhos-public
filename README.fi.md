@@ -9,8 +9,6 @@ Louhoksen työkaluja voi käyttää itsenäisesti tai osana suurempaa tuotantoko
 [Avaa Louhos](https://rasse2009.fi/louhos/) · [Ota yhteyttä](https://rasse2009.fi/louhos/yhteys)
 
 > [!NOTE]
-> Osa tässä esitellyistä työkaluista ja ominaisuuksista on vielä kehityksessä ja julkaistaan myöhemmin.
->
 > Louhos siirtyy pian [uuteen osoitteeseen](https://louhos.app/).
 
 ## Tutustu työkaluihin
@@ -50,11 +48,11 @@ Stage on työkalu tapahtumien minuuttiaikataulujen laatimiseen ja lavakellojen h
 
 Minuuttiaikataulu voi sisältää esimerkiksi puheenvuoroja, esityksiä, vaihtoja ja taukoja sekä ohjelmakohtaisia huomautuksia.
 
-- Minuuttiaikataulut
+- Minuuttiaikataulut[^1]
 - Lavakellot ja ajastimet
 - Erillinen lavanäyttö
 - Ohjelmakohtien ryhmittely
-- Minuuttiaikataulun tulostaminen
+- Minuuttiaikataulun tulostaminen[^1]
 
 [Avaa Stage](https://rasse2009.fi/louhos/stage/)
 
@@ -64,8 +62,8 @@ Equipment on työkalu oman ja yhteiskäytössä olevan tuotantokaluston hallinta
 
 - Kalustorekisteri ja kalustotunnukset
 - Kaluston luokittelu
-- Kalustovaraukset
-- Käyttäjäkohtaiset käyttöoikeudet ja varausryhmät
+- Kalustovaraukset[^1]
+- Käyttäjäkohtaiset käyttöoikeudet ja varausryhmät[^1]
 
 [Avaa Equipment](https://rasse2009.fi/louhos/equipment/)
 
@@ -94,3 +92,5 @@ Copyright © 2026 Rassetin. All rights reserved.
 No permission is granted to use, copy, modify, distribute or sublicense this software or its assets without prior written permission from the copyright holder.
 
 Third-party components are subject to their respective licenses.
+
+[^1]: Osa tässä esitellyistä työkaluista ja ominaisuuksista on vielä kehityksessä ja julkaistaan myöhemmin.
