@@ -1,6 +1,10 @@
 **English** · [Finnish](README.fi.md)
 
-# ![Louhos](https://rasse2009.fi/louhos/assets/hematite/media/brand/footer-wordmark-v2.svg)
+<h1>
+  <img src="https://rasse2009.fi/louhos/assets/hematite/media/brand/footer-wordmark-v2.svg" alt="Louhos">
+  &nbsp;
+  <img src="https://rasse2009.fi/louhos/assets/hematite/media/github/overview.svg" alt="Overview" width="157">
+</h1>
 
 Louhos is a collection of browser-based tools for live production. It includes cue lists, stage clocks and run-of-show schedules, as well as tools for managing equipment and timing camera shots.
 
