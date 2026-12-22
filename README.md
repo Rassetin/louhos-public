@@ -9,8 +9,6 @@ Each tool can be used independently or as part of a larger production setup. Dep
 [Open Louhos](https://rasse2009.fi/louhos/?lang=en) · [Contact us](https://rasse2009.fi/louhos/yhteys?lang=en)
 
 > [!NOTE]
-> Some of the tools and features described here are still in development and will be released later.
->
 > Louhos will soon be moving to a [new address](https://louhos.app/?lang=en).
 
 ## Explore the tools
@@ -50,11 +48,11 @@ Stage is a tool for creating run-of-show schedules and displaying the remaining 
 
 A schedule can include talks, performances, changeovers and breaks, along with notes for each item.
 
-- Run-of-show schedules
+- Run-of-show schedules[^1]
 - Stage clocks and countdown timers
 - Dedicated stage display
 - Schedule item grouping
-- Printable schedules
+- Printable schedules[^1]
 
 [Open Stage](https://rasse2009.fi/louhos/stage/?lang=en)
 
@@ -64,8 +62,8 @@ Equipment is a tool for managing personal and shared production equipment. Equip
 
 - Equipment inventory and asset IDs
 - Categories and subcategories
-- Equipment bookings
-- User permissions and booking groups
+- Equipment bookings[^1]
+- User permissions and booking groups[^1]
 
 [Open Equipment](https://rasse2009.fi/louhos/equipment/?lang=en)
 
@@ -94,3 +92,5 @@ Copyright © 2026 Rassetin. All rights reserved.
 No permission is granted to use, copy, modify, distribute or sublicense this software or its assets without prior written permission from the copyright holder.
 
 Third-party components are subject to their respective licenses.
+
+[^1]: > Some of the tools and features described here are still in development and will be released later.
